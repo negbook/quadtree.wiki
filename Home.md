@@ -1,4 +1,6 @@
 Welcome to the quadtree wiki!
+In quadtree we can use vector2 all the time instead vector3
+or just use vector3 everything's okay.
 
 * Init
   * [QuadTree.new](https://github.com/negbook/quadtree/wiki/QuadTree.new)
