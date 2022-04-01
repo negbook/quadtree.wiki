@@ -1,10 +1,15 @@
 ```
 local point = vector3(1.0,1.0,30.0)
-tree:query_objects_by_point("egg",point)
+local results = tree:query_objects_by_point("egg",point)
+print(#results)
 ```
 
 ```
 local point = vector3(1.0,1.0,30.0)
 local radius = 5.0
-tree:query_objects_by_point("ball",point,radius)
+local results = tree:query_objects_by_point("ball",point,radius)
+print(#results)
+for i,v in pairs(results) do 
+    print(v.hello)
+end 
 ```
