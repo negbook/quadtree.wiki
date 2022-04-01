@@ -16,6 +16,7 @@ or just use vector3 everything's okay.
   * Insert / Remove
     * [tree:insert_object](https://github.com/negbook/quadtree/wiki/tree:insert_object)
     * [tree:remove_object](https://github.com/negbook/quadtree/wiki/tree:remove_object)
+    * tree:update_object
     * tree:clear_objects
   * Query
     * [tree:query_objects_by_point](https://github.com/negbook/quadtree/wiki/tree:query_objects_by_point)
