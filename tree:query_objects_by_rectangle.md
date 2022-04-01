@@ -1,3 +1,4 @@
+Just like tree:query_points_by_point but we use a rectangle area to search the query.
 ```
 local results = tree:query_objects_by_rectangle("egg",{
     center = vector3(222.0,4000.0,30.0),
