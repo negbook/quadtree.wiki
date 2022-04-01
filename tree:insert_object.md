@@ -25,7 +25,7 @@ for i=1,1000 do
     tree:insert_object("ball",{
         center = coords,
         size = vector3(radius ,radius ,radius ),
-        whatisthat = "ball"
+        hello = "ball"
     })
 end
 ```
