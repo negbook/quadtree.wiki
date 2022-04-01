@@ -5,6 +5,6 @@ local results = tree:query_objects_by_rectangle("egg",{
 })
 print("object by rectangle",#results)
 for i=1,#results do
-    print(results[i])
+    print(results[i].whatisthat)
 end 
 ```
