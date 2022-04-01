@@ -1,2 +1,5 @@
 * Init
   * [QuadTree.new](https://github.com/negbook/quadtree/wiki/QuadTree.new)
+* Points
+  * Insert
+    * [tree:insert_point](https://github.com/negbook/quadtree/wiki/tree:insert_point)
