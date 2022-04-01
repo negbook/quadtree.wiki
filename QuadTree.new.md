@@ -9,10 +9,12 @@ local mapMinZ, mapMaxZ = 8000, 8000
 local mapCenter = vector3(mapMinX + (mapMaxX - mapMinX) / 2, mapMinY + (mapMaxY - mapMinY) / 2, mapMinZ + (mapMaxZ - mapMinZ) / 2)
 local mapSize = vector3(mapMaxX - mapMinX, mapMaxY - mapMinY, mapMaxZ - mapMinZ)
 
-local gamemap_tree = QuadTree.new({
-    center = mapCenter,
+local boundary = {
+    center = mapCenter, --must
     game_center = mapCenter - vector3(0.0,0.0,mapMinZ + (mapMaxZ - mapMinZ) / 2),
-    size = mapSize 
-}, 4)
+    size = mapSize --must
+}
+local maxcapacity = 4
+local gamemap_tree = QuadTree.new(boundary, maxcapacity)
 
 ```
