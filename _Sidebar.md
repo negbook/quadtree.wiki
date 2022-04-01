@@ -20,3 +20,4 @@
     * [tree:query_objects_by_rectangle](https://github.com/negbook/quadtree/wiki/tree:query_objects_by_rectangle)
 * Others
     * tree:clear_all
+    * [tree:Debug](https://github.com/negbook/quadtree/wiki/tree:Debug)
