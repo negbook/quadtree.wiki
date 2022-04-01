@@ -12,3 +12,5 @@
   * Query
     * [tree:query_objects_by_point](https://github.com/negbook/quadtree/wiki/tree:query_objects_by_point)
     * [tree:query_objects_by_rectangle](https://github.com/negbook/quadtree/wiki/tree:query_objects_by_rectangle)
+* Debug
+  * [tree:Debug](https://github.com/negbook/quadtree/wiki/tree:Debug)
