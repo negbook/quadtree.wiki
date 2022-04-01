@@ -12,8 +12,9 @@ local mapSize = vector3(mapMaxX - mapMinX, mapMaxY - mapMinY, mapMaxZ - mapMinZ)
 local boundary = {
     center = mapCenter, --must
     game_center = mapCenter - vector3(0.0,0.0,mapMinZ + (mapMaxZ - mapMinZ) / 2),
-    size = mapSize --must
+    size = mapSize --vector3(width,length,hight)
 }
+-- the boundary must have center and size.
 local maxcapacity = 4
 local gamemap_tree = QuadTree.new(boundary, maxcapacity)
 
