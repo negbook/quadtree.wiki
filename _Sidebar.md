@@ -5,3 +5,4 @@
     * [tree:insert_point](https://github.com/negbook/quadtree/wiki/tree:insert_point)
   * Query
     * [tree:query_points_by_point](https://github.com/negbook/quadtree/wiki/tree:query_points_by_point)
+    * [tree:query_points_by_rectangle](https://github.com/negbook/quadtree/wiki/tree:query_points_by_rectangle)
