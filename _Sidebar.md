@@ -1,1 +1,2 @@
-* [QuadTree.new](https://github.com/negbook/quadtree/wiki/QuadTree.new)
+* Init
+  * [QuadTree.new](https://github.com/negbook/quadtree/wiki/QuadTree.new)
