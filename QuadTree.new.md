@@ -1,4 +1,5 @@
-## QuadTree.new
+## QuadTree.new 
+Init a game map quadtree
 ```
 local mapMinX, mapMinY, mapMaxX, mapMaxY = -3700, -4400, 4500, 8000
 local mapMinZ, mapMaxZ = 8000, 8000
