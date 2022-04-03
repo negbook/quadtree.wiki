@@ -1,4 +1,4 @@
-The object should be a table, must have center and size
+The object should be a table, must have center and (size or min,max)
 
 ```
 for i=1,1000 do 
@@ -29,3 +29,17 @@ for i=1,1000 do
     })
 end
 ```
+
+for i=1,1000 do 
+    local x = math.random(0,8000)
+    local y = math.random(0,8000)
+    local z = math.random(0,8000)
+    local coords = vector3(x,y,z)
+    
+    tree:insert_object("egg",{
+        center = coords,
+        min = vector3(x-1,y-1,z-1),
+        max = vector3(x+1,y+1,z+1),
+        whatisthat = "egg"..(i)
+    })
+end
