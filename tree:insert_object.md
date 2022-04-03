@@ -30,6 +30,7 @@ for i=1,1000 do
 end
 ```
 
+```
 for i=1,1000 do 
     local x = math.random(0,8000)
     local y = math.random(0,8000)
@@ -43,3 +44,4 @@ for i=1,1000 do
         whatisthat = "egg"..(i)
     })
 end
+```
